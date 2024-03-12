@@ -1,0 +1,47 @@
+<?php
+  
+
+  if(isset($_POST['stupdact']))
+{
+   
+
+    $idconsul=trim($_POST['txtidconsul']);
+
+
+    try {
+
+        $query = "UPDATE consultorio SET estado='1' WHERE idconsul=:idconsul LIMIT 1";
+        $statement = $connect->prepare($query);
+
+        $data = [
+            
+            ':idconsul' => $idconsul
+        ];
+        $query_execute = $statement->execute($data);
+
+        if($query_execute)
+        {
+            echo '<script type="text/javascript">
+swal("¡Actualizado!", "Activado correctamente", "success").then(function() {
+            window.location = "../mantenimiento/consultorios.php";
+        });
+        </script>';
+            exit(0);
+        }
+        else
+        {
+           echo '<script type="text/javascript">
+swal("Error!", "Error al actualizar", "error").then(function() {
+            window.location = "../mantenimiento/consultorios.php";
+        });
+        </script>';
+            exit(0);
+        }
+
+    } catch (PDOException $e) {
+        echo $e->getMessage();
+    }
+}
+
+
+?>
