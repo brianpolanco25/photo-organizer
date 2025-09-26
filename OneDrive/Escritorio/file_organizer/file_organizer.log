@@ -1,0 +1,36 @@
+2025-09-25 21:04:38,431 - INFO - Starting daily folder creation
+2025-09-25 21:04:38,431 - INFO - Daily directory already exists: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25
+2025-09-25 21:04:38,431 - INFO - Size directory already exists: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\1.5X2
+2025-09-25 21:04:38,431 - INFO - Size directory already exists: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\2X2
+2025-09-25 21:04:38,431 - INFO - Successfully created daily folders at C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25
+2025-09-25 21:04:38,720 - INFO - Starting file monitoring
+2025-09-25 21:04:38,722 - INFO - Started monitoring C:\Users\brian\OneDrive\Escritorio\Fotos-Script
+2025-09-25 21:16:47,848 - INFO - Starting daily folder creation
+2025-09-25 21:16:47,848 - INFO - Daily directory already exists: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25
+2025-09-25 21:16:47,848 - INFO - Size directory already exists: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\1.5X2
+2025-09-25 21:16:47,848 - INFO - Size directory already exists: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\2X2
+2025-09-25 21:16:47,848 - INFO - Successfully created daily folders at C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25
+2025-09-25 21:16:48,096 - INFO - Starting file monitoring
+2025-09-25 21:16:48,099 - INFO - Started monitoring C:\Users\brian\OneDrive\Escritorio\Fotos-Script
+2025-09-25 21:32:14,100 - INFO - Starting daily folder creation
+2025-09-25 21:32:14,102 - INFO - Created daily directory: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25
+2025-09-25 21:32:14,103 - INFO - Created size directory: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\1.5X2
+2025-09-25 21:32:14,104 - INFO - Created size directory: C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\2X2
+2025-09-25 21:32:14,104 - INFO - Successfully created daily folders at C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25
+2025-09-25 21:32:14,194 - INFO - Starting file monitoring
+2025-09-25 21:32:14,195 - INFO - Started monitoring C:\Users\brian\OneDrive\Escritorio\Fotos-Script
+2025-09-25 21:32:23,372 - INFO - New image detected: C:\Users\brian\OneDrive\Escritorio\Fotos-Script\WhatsApp Image 2025-09-25 at 7.57.57 PM_2.jpeg
+2025-09-25 21:32:24,516 - INFO - Image size: 1.5in x 2.0in
+2025-09-25 21:32:24,516 - INFO - Moved WhatsApp Image 2025-09-25 at 7.57.57 PM_2.jpeg to C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\1.5X2\WhatsApp Image 2025-09-25 at 7.57.57 PM_2.jpeg
+2025-09-25 21:32:24,516 - INFO - New image detected: C:\Users\brian\OneDrive\Escritorio\Fotos-Script\WhatsApp Image 2025-09-25 at 7.57.57 PM.jpeg
+2025-09-25 21:32:25,526 - INFO - Image size: 7.71in x 5.14in
+2025-09-25 21:32:25,526 - WARNING - No matching size folder found for WhatsApp Image 2025-09-25 at 7.57.57 PM.jpeg (7.71in x 5.14in)
+2025-09-25 21:32:25,526 - INFO - New image detected: C:\Users\brian\OneDrive\Escritorio\Fotos-Script\WhatsApp Image 2025-09-25 at 7.57.57 PM_1.jpeg
+2025-09-25 21:32:26,536 - INFO - Image size: 2.0in x 2.0in
+2025-09-25 21:32:26,537 - INFO - Moved WhatsApp Image 2025-09-25 at 7.57.57 PM_1.jpeg to C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\2X2\WhatsApp Image 2025-09-25 at 7.57.57 PM_1.jpeg
+2025-09-25 21:34:11,080 - INFO - New image detected: C:\Users\brian\OneDrive\Escritorio\Fotos-Script\WhatsApp Image 2025-09-25 at 7.57.57 PM_2.jpeg
+2025-09-25 21:34:12,081 - INFO - Image size: 1.5in x 2.0in
+2025-09-25 21:34:12,081 - INFO - Moved WhatsApp Image 2025-09-25 at 7.57.57 PM_2.jpeg to C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\1.5X2\WhatsApp Image 2025-09-25 at 7.57.57 PM_2.jpeg
+2025-09-25 21:34:12,081 - INFO - New image detected: C:\Users\brian\OneDrive\Escritorio\Fotos-Script\WhatsApp Image 2025-09-25 at 7.57.57 PM_1.jpeg
+2025-09-25 21:34:13,083 - INFO - Image size: 2.0in x 2.0in
+2025-09-25 21:34:13,083 - INFO - Moved WhatsApp Image 2025-09-25 at 7.57.57 PM_1.jpeg to C:\Users\brian\OneDrive\Escritorio\Escritorio\2025-09-25\2X2\WhatsApp Image 2025-09-25 at 7.57.57 PM_1.jpeg
